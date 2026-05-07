@@ -1,0 +1,49 @@
+#EXTM3U
+
+#EXTINF:-1 tvg-id="TodoNoticias.ar" tvg-name="TN Todo Noticias" group-title="Argentina National",TN Todo Noticias
+https://www.youtube.com/c/todonoticias/live
+
+#EXTINF:-1 tvg-id="Encuentro.ar" tvg-name="Encuentro" group-title="Argentina National",Encuentro
+https://www.youtube.com/user/encuentro/live
+
+#EXTINF:-1 tvg-id="Aunar.ar" tvg-name="Aunar" group-title="Argentina National",Aunar
+https://5fb24b460df87.streamlock.net/live-cont.ar/mirador/playlist.m3u8
+
+#EXTINF:-1 tvg-id="CineAr.ar" tvg-name="Cine.AR" group-title="Argentina National",Cine.AR
+https://5fb24b460df87.streamlock.net/live-cont.ar/cinear/playlist.m3u8
+
+#EXTINF:-1 tvg-id="TECTV.ar" tvg-name="Tec TV" group-title="Argentina National",Tec TV
+https://tv.initium.net.ar:3939/live/tectvmainlive.m3u8
+
+#EXTINF:-1 tvg-id="TVPublica.ar" tvg-name="Televisión Pública" group-title="Argentina National",Televisión Pública
+https://www.youtube.com/user/TVPublicaArgentina/live
+
+#EXTINF:-1 tvg-id="DeporTV.ar" tvg-name="DeporTV" group-title="Argentina National",DeporTV
+https://5fb24b460df87.streamlock.net/live-cont.ar/deportv/playlist.m3u8
+
+#EXTINF:-1 tvg-id="Canal26.ar" tvg-name="Canal 26" group-title="Argentina National",Canal 26
+https://www.youtube.com/c/canal26/live
+
+#EXTINF:-1 tvg-id="CronicaTV.ar" tvg-name="Crónica TV" group-title="Argentina National",Crónica TV
+https://www.youtube.com/c/cronicatv/live
+
+#EXTINF:-1 tvg-id="C5N.ar" tvg-name="C5N" group-title="Argentina National",C5N
+https://www.youtube.com/c/c5n/live
+
+#EXTINF:-1 tvg-id="LaNacionPlus.ar" tvg-name="LN+" group-title="Argentina National",LN+
+https://www.youtube.com/c/LaNacionMas/live
+
+#EXTINF:-1 tvg-id="Telemax.ar" tvg-name="Telemax" group-title="Buenos Aires",Telemax
+https://live-edge01.telecentro.net.ar/live/smil:tlx.smil/playlist.m3u8
+
+#EXTINF:-1 tvg-id="NETTV.ar" tvg-name="Net TV" group-title="Buenos Aires",Net TV
+https://unlimited1-us.dps.live/nettv/nettv.smil/playlist.m3u8
+
+#EXTINF:-1 tvg-id="ElTrece.ar" tvg-name="El Trece" group-title="Buenos Aires",El Trece
+https://live-01-02-eltrece.vodgc.net/eltrecetv/index.m3u8
+
+#EXTINF:-1 tvg-id="ElNueve.ar" tvg-name="El Nueve" group-title="Buenos Aires",El Nueve
+https://octubre-live.cdn.vustreams.com/live/channel09/live.isml/live.m3u8
+
+#EXTINF:-1 tvg-id="Telefe.ar" tvg-name="Telefe" group-title="Buenos Aires",Telefe
+https://telefe.com/Api/Videos/GetSourceUrl/694564/0/HLS?.m3u8
